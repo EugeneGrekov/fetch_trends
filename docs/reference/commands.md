@@ -185,7 +185,7 @@ Default tests and release checks must not call live external APIs, payment provi
 - Purpose: build and start or restart the local autocomplete bridge under PM2.
 - Example: `npm run autocomplete:pm2`
 - Inputs: the PM2 ecosystem configuration and optional environment overrides.
-- Outputs: compiled JavaScript and one PM2-managed API process bound to `127.0.0.1:3099` by default.
+- Outputs: compiled JavaScript and one PM2-managed API process bound to `127.0.0.1:8089`.
 - Live services: startup no; submitted jobs call Google Autocomplete through Playwright.
 - SQLite writes: startup applies migrations; submitted jobs write bridge state.
 - File outputs: build output plus autocomplete artifacts when jobs run.

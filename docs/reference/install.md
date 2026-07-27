@@ -130,7 +130,7 @@ pm2 save
 Run the platform-specific command printed by `pm2 startup`, then run `pm2 save`
 again. That enables restoration after a machine restart.
 
-The default API address is `http://127.0.0.1:3099`. Useful PM2 checks:
+The managed API address is `http://127.0.0.1:8089`. Useful PM2 checks:
 
 ```bash
 pm2 status fetch-trends-autocomplete-api
@@ -147,7 +147,7 @@ Load the extension:
 5. Reload an existing `chatgpt.com` tab, or open a new one.
 6. On that ChatGPT tab, click the extension icon. A settings drawer opens over
    the right side of the page.
-7. Enter `http://127.0.0.1:3099`, the local username, and the password once.
+7. Enter `http://127.0.0.1:8089`, the local username, and the password once.
 8. Select Automatic or Semi-automatic mode after the connection succeeds.
 9. To enable Google Trends capture, select **Allow screenshots** once in the
    drawer and accept Chrome's optional page-access prompt.
