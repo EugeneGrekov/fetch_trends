@@ -1,5 +1,9 @@
 # fetch_trends
 
+## Shared handbook
+
+Use [Projects Infrastructure](https://github.com/EugeneGrekov/PROJECTS_INFRASTRUCTURE) as the source for cross-project guidance. On the operator Mac it lives at `~/DevProjects/PROJECTS_INFRASTRUCTURE`. For this project, start with architecture and work records ([guide](https://github.com/EugeneGrekov/PROJECTS_INFRASTRUCTURE/blob/main/architecture/technology.md) and [companion guide](https://github.com/EugeneGrekov/PROJECTS_INFRASTRUCTURE/blob/main/runbooks/knowledge-maintenance.md)). Follow this repository’s own rules for its implementation, accounts and releases.
+
 ## Project Name
 
 Local Google Autocomplete research CLI for validating search language around micro-business ideas.
